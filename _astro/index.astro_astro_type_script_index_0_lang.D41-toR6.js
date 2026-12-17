@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/boot.BcmGqJyw.js","_astro/rolldown-runtime.BLXQ4ufn.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.zlN-8QpG.js";var t=document.getElementById(`mb-redirect`);t&&e(async()=>{let{openStore:e}=await import(`./boot.BcmGqJyw.js`).then(e=>e.t);return{openStore:e}},__vite__mapDeps([0,1])).then(({openStore:e})=>{let n=e({lang:t.dataset.lang??`en`,base:``,siteName:``,countries:{},careers:[],careerLabels:{en:[],es:[],pt:[]}});n.person(n.state.session.personId)&&location.replace(t.dataset.to??``)});

@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LATeNA</title><meta name="robots" content="noindex"><noscript><meta http-equiv="refresh" content="0; url=/eDNA_latam_website/en/"></noscript><script>(function(){const LANGS = ["en","es","pt"];
+const DEFAULT_LANG = "en";
+const base = "/eDNA_latam_website";
+
+      var pick = DEFAULT_LANG;
+      try {
+        var saved = localStorage.getItem('lang');
+        if (saved && LANGS.indexOf(saved) > -1) pick = saved;
+        else {
+          var prefs = navigator.languages || [navigator.language || ''];
+          for (var i = 0; i < prefs.length; i++) {
+            var code = String(prefs[i]).slice(0, 2).toLowerCase();
+            if (LANGS.indexOf(code) > -1) { pick = code; break; }
+          }
+        }
+      } catch (e) {}
+      location.replace(base + '/' + pick + '/');
+    })();</script></head><body><p><a href="/eDNA_latam_website/en/">EN</a> | <a href="/eDNA_latam_website/es/">ES</a> | <a href="/eDNA_latam_website/pt/">PT</a></p></body></html>
